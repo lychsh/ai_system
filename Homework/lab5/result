@@ -1,0 +1,668 @@
+
+温度为0.01：
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. They're AI systems that process and generate human-like text. I should mention their key features like training on vast data, understanding context, and generating coherent responses.
+
+I need to highlight their applications—like answering questions, writing, coding, etc. Also, maybe touch on their importance in NLP and how they differ from smaller models. Oh, and don't forget to note that they're developed by companies like Google, Meta, and OpenAI. Keep it concise but informative. Make sure the language is clear and not too technical. Avoid jargon so it's accessible. Check if I'm covering the main points: definition, capabilities, uses, and significance. Yeah, that should do it.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Trained on massive amounts of data, they can perform tasks such as answering questions, writing essays, coding, creating stories, and engaging in conversations. These models excel at recognizing patterns, context, and nuances in language, making them powerful tools for natural language processing (NLP). Developed by companies like Google, Meta, and OpenAI, LLMs have revolutionized fields like customer service, content creation, and research by enabling machines to mimic human creativity and reasoning. Their ability to adapt to diverse tasks makes them a cornerstone of modern AI technology.
+
+
+
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. They're AI systems that process and generate human-like text. I should mention their key features like training on vast data, understanding context, and generating coherent responses.
+
+I need to highlight their applications—like answering questions, writing, coding, etc. Also, maybe touch on their importance in NLP and how they differ from traditional models. Oh, and don't forget to mention the scale, like billions of parameters. Keep it concise but informative. Avoid jargon so it's accessible. Make sure the flow is logical: definition, capabilities, uses, significance. Check for clarity and brevity. Alright, that should cover it.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Trained on massive amounts of data, they can perform tasks such as answering questions, writing essays, coding, creating stories, and engaging in conversations. These models excel at recognizing patterns, context, and nuances in language, making them powerful tools in natural language processing (NLP). Their ability to generate coherent and contextually relevant responses has revolutionized fields like customer service, content creation, and research, while also raising discussions about ethics, bias, and the future of human-AI collaboration.
+
+
+
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. They're AI systems that process and generate human-like text. I should mention their key features like training on vast data, understanding context, and generating coherent responses.
+
+I need to highlight their applications—like answering questions, writing, coding, etc. Also, maybe touch on their importance in NLP and how they differ from smaller models. Oh, and don't forget to mention the underlying technologies like neural networks and transformer architecture. Keep it concise but informative. Make sure it's easy to understand without too much jargon. Let me check if I'm covering the main points: definition, capabilities, uses, and significance. Yeah, that should do it.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Trained on massive amounts of data, they can perform tasks such as answering questions, writing essays, coding, creating stories, and more. These models use deep learning techniques, particularly transformer architectures, to process context and patterns in language, enabling them to produce coherent and contextually relevant responses. LLMs have revolutionized natural language processing (NLP) and are widely used in fields like customer service, content creation, and research. Their ability to adapt to diverse tasks makes them a cornerstone of modern AI technology.
+
+温度为1.2：
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. I should mention that they're AI systems based on deep learning, right? They process and generate human-like text.
+
+Hmm, need to explain their main functions: answering questions, writing, translating, etc. Maybe give examples like chatbots or content creation tools. Oh, and talk about their training on vast data. That's important because it's how they learn to understand context and patterns.
+
+Also, mention their applications across various fields like healthcare, finance, education. But keep it concise. Don't go into too much technical detail. Maybe touch on their impact on industries and society. Wait, the user asked for a short intro, so I should avoid getting too deep into specifics.
+
+Check if there's anything else. Should I mention the difference between them and traditional models? Maybe not necessary for a short intro. Focus on key points: definition, capabilities, training, applications. Keep it clear and easy to understand. Alright, let me put that together in a smooth paragraph.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Powered by deep learning, they process vast amounts of data to recognize patterns, contexts, and relationships in language. These models can perform tasks such as answering questions, writing essays, coding, translating languages, and even engaging in conversations. Trained on diverse datasets, LLMs excel at generating coherent and contextually relevant responses, making them valuable tools in fields like education, healthcare, technology, and creative industries. Their ability to adapt to different tasks and domains has revolutionized how we interact with information and automate complex processes.
+
+
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user asked for a short introduction to large language models. Let me start by recalling what I know about them. LLMs are a type of AI model that's trained on a massive amount of text data. They can generate human-like text, answer questions, and perform various tasks.
+
+I need to make sure the introduction is concise but covers the key points. First, define what LLMs are. Then mention their training process, maybe using deep learning techniques like transformers. Explain their applications, such as answering questions, writing, coding, etc. Also, highlight their ability to understand and generate contextually relevant responses.
+
+Wait, should I mention the size? Like, they're "large" because they have billions of parameters. That's important. Also, the transformer architecture is crucial since it's based on self-attention mechanisms. Maybe include how they process sequential data effectively.
+
+Don't forget to note that they're widely used in various industries now. But keep it brief. Avoid technical jargon so it's accessible. Check if there's anything else. Oh, maybe touch on their potential and limitations. But since it's a short intro, perhaps just focus on the main aspects without diving into negatives.
+
+Let me structure this: Start with a definition, explain training, architecture, applications, and current impact. Keep each part short. Make sure it flows well and is easy to understand.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Trained on vast amounts of textual data, they use deep learning techniques, particularly transformer architectures, to process and generate coherent, context-aware responses. These models excel at tasks like answering questions, writing essays, coding, summarizing text, and even creative writing. Their ability to grasp nuanced context and patterns makes them powerful tools across industries, from customer service to research. While still evolving, LLMs represent a significant leap in AI capabilities, reshaping how we interact with technology.
+
+
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. I should mention that they're AI systems based on deep learning, specifically using transformer architectures.
+
+I need to explain their main purpose: understanding and generating human-like text. Applications like answering questions, writing, translating, etc., come to mind. Maybe list some examples like chatbots or content creation tools.
+
+Also, important to note their scale—trained on vast amounts of data, which allows them to handle complex tasks. But I should balance that with a mention of challenges, like ethical concerns or limitations in specific domains.
+
+Keep it concise but cover key points: architecture, training data, applications, capabilities, and potential issues. Avoid jargon so it's accessible. Make sure the flow is logical from definition to uses to considerations.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Based on deep learning and transformer architectures, they process vast amounts of data to recognize patterns, context, and meaning in language. These models can perform tasks such as answering questions, writing essays, coding, translating languages, and creating creative content. Trained on extensive textual datasets, LLMs excel at generating coherent and contextually relevant responses, making them powerful tools for productivity, communication, and innovation. However, they also raise considerations around ethics, bias, and the need for responsible use.
+
+
+温度0.7，enable_thinking（ture/false）：
+true：
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+<think>
+Okay, the user wants a short introduction to large language models. Let me start by defining what they are. I should mention that they're AI systems based on deep learning, specifically transformer architecture. Need to explain their purpose: processing and generating human-like text.
+
+I should highlight their applications, like answering questions, writing, coding, etc. Also, mention their scale—trained on vast amounts of data. Maybe touch on how they're used in various industries. But keep it concise since the user asked for a short intro. Avoid technical jargon but still be accurate. Make sure to note that they're powerful tools but have limitations, like not being perfect. Alright, structure that into a few clear sentences.
+</think>
+
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. Based on deep learning and transformer architecture, they process vast amounts of data to recognize patterns, answer questions, write stories, code, or engage in conversations. These models are trained on extensive datasets, enabling them to perform tasks across diverse fields, from creative writing to scientific research. While highly capable, they rely on context and may not always provide perfect or unbiased responses. LLMs represent a significant leap in AI, offering powerful tools for communication, problem-solving, and innovation.
+
+
+false：
+⏳ Note: The 1st run may take ~8 mins for kernel compilation, subsequent runs will take only seconds.
+Large language models (LLMs) are advanced artificial intelligence systems designed to understand and generate human-like text. They are trained on vast amounts of text data from the internet, books, articles, and other sources, allowing them to recognize patterns, context, and meaning in language. LLMs can perform a wide range of tasks, such as answering questions, writing essays, coding, translating languages, and even engaging in conversations. These models are typically based on deep learning techniques, using neural networks with many layers to process and generate text. Their ability to handle complex and nuanced language makes them powerful tools in fields like education, business, healthcare, and more.
+
+vllm服务器输出：
+(APIServer pid=64441) INFO:     127.0.0.1:58646 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=64441) INFO 06-08 17:31:32 [loggers.py:248] Engine 000: Avg prompt throughput: 1.8 tokens/s, Avg generation throughput: 4.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 76.2%
+(APIServer pid=64441) INFO 06-08 17:31:42 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 9.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.1%, Prefix cache hit rate: 76.2%
+(APIServer pid=64441) INFO 06-08 17:31:52 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 9.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.2%, Prefix cache hit rate: 76.2%
+(APIServer pid=64441) INFO 06-08 17:32:02 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 3.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 76.2%
+(APIServer pid=64441) INFO 06-08 17:32:12 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 76.2%
+(APIServer pid=64441) INFO:     127.0.0.1:53980 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=64441) INFO 06-08 17:39:42 [loggers.py:248] Engine 000: Avg prompt throughput: 2.2 tokens/s, Avg generation throughput: 4.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.1%, Prefix cache hit rate: 75.7%
+(APIServer pid=64441) INFO 06-08 17:39:52 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 8.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 75.7%
+(APIServer pid=64441) INFO 06-08 17:40:02 [loggers.py:248] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 75.7%
+
+
+初次运行模型log：
+
+
+再次运行模型log：
+root@a34852d34e08:/home/lab5# ./run_serve.sh
+INFO 06-08 19:23:35 [__init__.py:43] Available plugins for group vllm.platform_plugins:
+INFO 06-08 19:23:35 [__init__.py:45] - fl -> vllm_fl:register
+INFO 06-08 19:23:35 [__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+INFO 06-08 19:23:40 [__init__.py:217] Platform plugin fl is activated
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING 06-08 19:23:42 [interface.py:221] Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/parser/responses_parser.py:19: DeprecationWarning: `vllm.transformers_utils.tokenizer.AnyTokenizer` has been moved to `vllm.tokenizers.TokenizerLike`. The old name will be removed in v0.14.
+  from vllm.transformers_utils.tokenizer import AnyTokenizer
+/usr/local/lib/python3.10/site-packages/vllm/entrypoints/context.py:44: DeprecationWarning: `vllm.transformers_utils.tokenizer.AnyTokenizer` has been moved to `vllm.tokenizers.TokenizerLike`. The old name will be removed in v0.14.
+  from vllm.transformers_utils.tokenizer import AnyTokenizer
+WARNING 06-08 19:23:45 [registry.py:774] Model architecture Qwen3NextForCausalLM is already registered, and will be overwritten by the new model class vllm_fl.models.qwen3_next:Qwen3NextForCausalLM.
+WARNING 06-08 19:23:45 [registry.py:774] Model architecture MiniCPMO is already registered, and will be overwritten by the new model class vllm_fl.models.minicpmo:MiniCPMO.
+(APIServer pid=164727) INFO 06-08 19:23:45 [api_server.py:1351] vLLM API server version 0.13.0
+(APIServer pid=164727) INFO 06-08 19:23:45 [utils.py:253] non-default args: {'model_tag': '/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', 'model': '/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', 'enforce_eager': True, 'served_model_name': ['qwen']}
+(APIServer pid=164727) INFO 06-08 19:23:45 [model.py:514] Resolved architecture: Qwen3ForCausalLM
+(APIServer pid=164727) INFO 06-08 19:23:45 [model.py:1661] Using max model len 40960
+(APIServer pid=164727) INFO 06-08 19:23:45 [scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=2048.
+(APIServer pid=164727) WARNING 06-08 19:23:45 [vllm.py:622] Enforce eager set, overriding optimization level to -O0
+(APIServer pid=164727) INFO 06-08 19:23:45 [vllm.py:722] Cudagraph is disabled under eager mode
+INFO 06-08 19:23:48 [__init__.py:43] Available plugins for group vllm.platform_plugins:
+INFO 06-08 19:23:48 [__init__.py:45] - fl -> vllm_fl:register
+INFO 06-08 19:23:48 [__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+INFO 06-08 19:23:53 [__init__.py:217] Platform plugin fl is activated
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING 06-08 19:23:56 [interface.py:221] Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+(EngineCore_DP0 pid=164948) WARNING 06-08 19:23:58 [registry.py:774] Model architecture Qwen3NextForCausalLM is already registered, and will be overwritten by the new model class vllm_fl.models.qwen3_next:Qwen3NextForCausalLM.
+(EngineCore_DP0 pid=164948) WARNING 06-08 19:23:58 [registry.py:774] Model architecture MiniCPMO is already registered, and will be overwritten by the new model class vllm_fl.models.minicpmo:MiniCPMO.
+(EngineCore_DP0 pid=164948) INFO 06-08 19:23:58 [core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', speculative_config=None, tokenizer='/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=qwen, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO custom_ops.py:76: Registering oot op: silu_and_mul as 'SiluAndMul'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO custom_ops.py:76: Registering oot op: rms_norm as 'RMSNorm'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO custom_ops.py:76: Registering oot op: rotary_embedding as 'RotaryEmbedding'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO custom_ops.py:76: Registering oot op: fused_moe as 'FusedMoE'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO custom_ops.py:76: Registering oot op: unquantized_fused_moe_method as 'UnquantizedFusedMoEMethod'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:23:58] INFO worker.py:263: [FlagGems] Enable all ops
+(EngineCore_DP0 pid=164948) /home/FlagGems/src/flag_gems/config.py:154: UserWarning: resolve_user_setting: no exclude ops found; returning empty list
+(EngineCore_DP0 pid=164948)   warnings.warn(
+(EngineCore_DP0 pid=164948) /usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/library.py:365: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+(EngineCore_DP0 pid=164948)   Overriding a previously registered kernel for the same operator and the same dispatch key
+(EngineCore_DP0 pid=164948)   operator: aten::_assert_async(Tensor self) -> ()
+(EngineCore_DP0 pid=164948)     registered at /home/corex/sw_home/apps/pytorch/build/aten/src/ATen/RegisterSchema.cpp:6
+(EngineCore_DP0 pid=164948)   dispatch key: CUDA
+(EngineCore_DP0 pid=164948)   previous kernel: registered at /home/corex/sw_home/apps/pytorch/build/aten/src/ATen/RegisterCPU_2.cpp:1169
+(EngineCore_DP0 pid=164948)        new kernel: registered at /dev/null:241 (Triggered internally at /home/corex/sw_home/apps/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:154.)
+(EngineCore_DP0 pid=164948)   self.m.impl(
+(EngineCore_DP0 pid=164948) INFO 06-08 19:23:58 [parallel_state.py:1203] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.0.17:46475 backend=nccl
+(EngineCore_DP0 pid=164948) INFO 06-08 19:23:58 [parallel_state.py:1411] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] INFO model_runner.py:3592: Starting to load model /root/.cache/modelscope/hub/models/Qwen/Qwen3-4B...
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] [INFO] [vllm_fl.dispatch.manager] OpManager initialized: 4 ops with 24 implementations
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] INFO manager.py:158: OpManager initialized: 4 ops with 24 implementations
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] [INFO] [vllm_fl.dispatch.policy] Using custom config from '/home/vllm-plugin-FL/vllm_fl/dispatch/config/iluvatar.yaml'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] INFO policy.py:355: Using custom config from '/home/vllm-plugin-FL/vllm_fl/dispatch/config/iluvatar.yaml'
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] [INFO] [vllm_fl.dispatch.manager] Op 'attention_backend' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] INFO manager.py:473: Op 'attention_backend' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:00] INFO platform.py:176: Using attention backend via dispatch (use_mla=False): vllm.v1.attention.backends.triton_attn.TritonAttentionBackend
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:01<00:03,  1.57s/it]
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:03<00:01,  1.60s/it]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.07it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.11s/it]
+(EngineCore_DP0 pid=164948)
+(EngineCore_DP0 pid=164948) INFO 06-08 19:24:04 [default_loader.py:308] Loading weights took 3.34 seconds
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] INFO model_runner.py:3691: Model loading took 7.5552 GiB memory and 3.575523 seconds
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] [INFO] [vllm_fl.dispatch.manager] Op 'rms_norm' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] INFO manager.py:473: Op 'rms_norm' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] [INFO] [vllm_fl.dispatch.manager] Op 'rotary_embedding' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] INFO manager.py:473: Op 'rotary_embedding' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] [INFO] [vllm_fl.dispatch.manager] Op 'silu_and_mul' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:04] INFO manager.py:473: Op 'silu_and_mul' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=164948) [2026-06-08 19:24:06] INFO worker.py:514: Available KV cache memory: 19.05 GiB
+(EngineCore_DP0 pid=164948) INFO 06-08 19:24:06 [kv_cache_utils.py:1291] GPU KV cache size: 138,736 tokens
+(EngineCore_DP0 pid=164948) INFO 06-08 19:24:06 [kv_cache_utils.py:1296] Maximum concurrency for 40,960 tokens per request: 3.39x
+(EngineCore_DP0 pid=164948) INFO 06-08 19:24:06 [core.py:259] init engine (profile, create kv cache, warmup model) took 2.07 seconds
+(EngineCore_DP0 pid=164948) WARNING 06-08 19:24:07 [vllm.py:629] Inductor compilation was disabled by user settings,Optimizations settings that are only active duringInductor compilation will be ignored.
+(EngineCore_DP0 pid=164948) INFO 06-08 19:24:07 [vllm.py:722] Cudagraph is disabled under eager mode
+(EngineCore_DP0 pid=164948) /usr/local/lib/python3.10/contextlib.py:142: ResourceWarning: Unclosed context <zmq.Context() at 0x7d47b18ecbd0>
+(EngineCore_DP0 pid=164948)   next(self.gen)
+(EngineCore_DP0 pid=164948) ResourceWarning: Enable tracemalloc to get the object allocation traceback
+(APIServer pid=164727) INFO 06-08 19:24:07 [api_server.py:1099] Supported tasks: ['generate']
+(APIServer pid=164727) WARNING 06-08 19:24:07 [model.py:1487] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+(APIServer pid=164727) INFO 06-08 19:24:07 [serving_responses.py:201] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+(APIServer pid=164727) INFO 06-08 19:24:07 [serving_chat.py:137] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+(APIServer pid=164727) INFO 06-08 19:24:07 [serving_completion.py:77] Using default completion sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+(APIServer pid=164727) INFO 06-08 19:24:07 [serving_chat.py:137] Using default chat sampling params from model: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+(APIServer pid=164727) INFO 06-08 19:24:07 [api_server.py:1425] Starting vLLM API server 0 on http://0.0.0.0:8000
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:38] Available routes are:
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /openapi.json, Methods: GET, HEAD
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /docs, Methods: GET, HEAD
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /redoc, Methods: GET, HEAD
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /is_scaling_elastic_ep, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /tokenize, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /detokenize, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /inference/v1/generate, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /pause, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /resume, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /is_paused, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /metrics, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /health, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /load, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/models, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /version, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/responses, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/messages, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/completions, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/audio/transcriptions, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/audio/translations, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /ping, Methods: GET
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /ping, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /invocations, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /classify, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/embeddings, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /score, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/score, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /rerank, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v1/rerank, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /v2/rerank, Methods: POST
+(APIServer pid=164727) INFO 06-08 19:24:07 [launcher.py:46] Route: /pooling, Methods: POST
+(APIServer pid=164727) /usr/local/corex-4.4.0/lib64/python3/dist-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+(APIServer pid=164727)   warnings.warn(  # deprecated in 14.0 - 2024-11-09
+(APIServer pid=164727) /usr/local/corex-4.4.0/lib64/python3/dist-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+(APIServer pid=164727)   from websockets.server import WebSocketServerProtocol
+(APIServer pid=164727) INFO:     Started server process [164727]
+(APIServer pid=164727) INFO:     Waiting for application startup.
+(APIServer pid=164727) INFO:     Application startup complete.
+
+
+vllm_bench:
+random-input-len 256
+random-output-len 32
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  6.41
+Total input tokens:                      512
+Total generated tokens:                  64
+Request throughput (req/s):              0.31
+Output token throughput (tok/s):         9.99
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          89.90
+---------------Time to First Token----------------
+Mean TTFT (ms):                          126.04
+Median TTFT (ms):                        126.04
+P99 TTFT (ms):                           127.60
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          99.25
+Median TPOT (ms):                        99.25
+P99 TPOT (ms):                           99.56
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           96.14
+Median ITL (ms):                         99.36
+P99 ITL (ms):                            101.25
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+
+random-input-len 256
+random-output-len 128
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  25.41
+Total input tokens:                      512
+Total generated tokens:                  256
+Request throughput (req/s):              0.08
+Output token throughput (tok/s):         10.08
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          30.23
+---------------Time to First Token----------------
+Mean TTFT (ms):                          128.59
+Median TTFT (ms):                        128.59
+P99 TTFT (ms):                           129.40
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          99.00
+Median TPOT (ms):                        99.00
+P99 TPOT (ms):                           99.26
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           98.23
+Median ITL (ms):                         99.17
+P99 ITL (ms):                            101.00
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+
+random-input-len 256
+random-output-len 256
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  50.34
+Total input tokens:                      512
+Total generated tokens:                  512
+Request throughput (req/s):              0.04
+Output token throughput (tok/s):         10.17
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          20.34
+---------------Time to First Token----------------
+Mean TTFT (ms):                          128.34
+Median TTFT (ms):                        128.34
+P99 TTFT (ms):                           128.87
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          98.20
+Median TPOT (ms):                        98.20
+P99 TPOT (ms):                           98.31
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           97.82
+Median ITL (ms):                         98.26
+P99 ITL (ms):                            100.41
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+
+random-input-len 128
+random-output-len 128
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  25.12
+Total input tokens:                      256
+Total generated tokens:                  256
+Request throughput (req/s):              0.08
+Output token throughput (tok/s):         10.19
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          20.38
+---------------Time to First Token----------------
+Mean TTFT (ms):                          125.17
+Median TTFT (ms):                        125.17
+P99 TTFT (ms):                           126.10
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          97.90
+Median TPOT (ms):                        97.90
+P99 TPOT (ms):                           98.01
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           97.13
+Median ITL (ms):                         97.85
+P99 ITL (ms):                            100.54
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+random-input-len 512
+random-output-len 128
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  25.20
+Total input tokens:                      1024
+Total generated tokens:                  256
+Request throughput (req/s):              0.08
+Output token throughput (tok/s):         10.16
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          50.80
+---------------Time to First Token----------------
+Mean TTFT (ms):                          132.00
+Median TTFT (ms):                        132.00
+P99 TTFT (ms):                           132.07
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          98.16
+Median TPOT (ms):                        98.16
+P99 TPOT (ms):                           98.30
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           97.39
+Median ITL (ms):                         98.23
+P99 ITL (ms):                            100.27
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+random-input-len 1024
+random-output-len 128
+============ Serving Benchmark Result ============
+Successful requests:                     2
+Failed requests:                         0
+Maximum request concurrency:             1
+Benchmark duration (s):                  25.07
+Total input tokens:                      2048
+Total generated tokens:                  256
+Request throughput (req/s):              0.08
+Output token throughput (tok/s):         10.21
+Peak output token throughput (tok/s):    11.00
+Peak concurrent requests:                2.00
+Total token throughput (tok/s):          91.88
+---------------Time to First Token----------------
+Mean TTFT (ms):                          139.99
+Median TTFT (ms):                        139.99
+P99 TTFT (ms):                           140.11
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          97.61
+Median TPOT (ms):                        97.61
+P99 TPOT (ms):                           97.69
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           96.85
+Median ITL (ms):                         97.51
+P99 ITL (ms):                            99.75
+==================================================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+
+
+root@a34852d34e08:/home/lab5# ./run_serve.sh
+INFO 06-08 20:36:45 [__init__.py:43] Available plugins for group vllm.platform_plugins:
+INFO 06-08 20:36:45 [__init__.py:45] - fl -> vllm_fl:register
+INFO 06-08 20:36:45 [__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+INFO 06-08 20:36:50 [__init__.py:217] Platform plugin fl is activated
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING 06-08 20:36:53 [interface.py:221] Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/parser/responses_parser.py:19: DeprecationWarning: `vllm.transformers_utils.tokenizer.AnyTokenizer` has been moved to `vllm.tokenizers.TokenizerLike`. The old name will be removed in v0.14.
+  from vllm.transformers_utils.tokenizer import AnyTokenizer
+/usr/local/lib/python3.10/site-packages/vllm/entrypoints/context.py:44: DeprecationWarning: `vllm.transformers_utils.tokenizer.AnyTokenizer` has been moved to `vllm.tokenizers.TokenizerLike`. The old name will be removed in v0.14.
+  from vllm.transformers_utils.tokenizer import AnyTokenizer
+WARNING 06-08 20:36:55 [registry.py:774] Model architecture Qwen3NextForCausalLM is already registered, and will be overwritten by the new model class vllm_fl.models.qwen3_next:Qwen3NextForCausalLM.
+WARNING 06-08 20:36:55 [registry.py:774] Model architecture MiniCPMO is already registered, and will be overwritten by the new model class vllm_fl.models.minicpmo:MiniCPMO.
+(APIServer pid=198655) INFO 06-08 20:36:55 [api_server.py:1351] vLLM API server version 0.13.0
+(APIServer pid=198655) INFO 06-08 20:36:55 [utils.py:253] non-default args: {'model_tag': '/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', 'model': '/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', 'served_model_name': ['qwen']}
+(APIServer pid=198655) INFO 06-08 20:36:55 [model.py:514] Resolved architecture: Qwen3ForCausalLM
+(APIServer pid=198655) INFO 06-08 20:36:55 [model.py:1661] Using max model len 40960
+(APIServer pid=198655) INFO 06-08 20:36:56 [scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=2048.
+INFO 06-08 20:36:58 [__init__.py:43] Available plugins for group vllm.platform_plugins:
+INFO 06-08 20:36:58 [__init__.py:45] - fl -> vllm_fl:register
+INFO 06-08 20:36:58 [__init__.py:48] All plugins in this group will be loaded. Set `VLLM_PLUGINS` to control which plugins to load.
+INFO 06-08 20:37:03 [__init__.py:217] Platform plugin fl is activated
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+WARNING 06-08 20:37:06 [interface.py:221] Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+(EngineCore_DP0 pid=198889) WARNING 06-08 20:37:08 [registry.py:774] Model architecture Qwen3NextForCausalLM is already registered, and will be overwritten by the new model class vllm_fl.models.qwen3_next:Qwen3NextForCausalLM.
+(EngineCore_DP0 pid=198889) WARNING 06-08 20:37:08 [registry.py:774] Model architecture MiniCPMO is already registered, and will be overwritten by the new model class vllm_fl.models.minicpmo:MiniCPMO.
+(EngineCore_DP0 pid=198889) INFO 06-08 20:37:08 [core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', speculative_config=None, tokenizer='/root/.cache/modelscope/hub/models/Qwen/Qwen3-4B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=40960, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=qwen, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': True, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO custom_ops.py:76: Registering oot op: silu_and_mul as 'SiluAndMul'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO custom_ops.py:76: Registering oot op: rms_norm as 'RMSNorm'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO custom_ops.py:76: Registering oot op: rotary_embedding as 'RotaryEmbedding'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO custom_ops.py:76: Registering oot op: fused_moe as 'FusedMoE'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO custom_ops.py:76: Registering oot op: unquantized_fused_moe_method as 'UnquantizedFusedMoEMethod'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:08] INFO worker.py:263: [FlagGems] Enable all ops
+(EngineCore_DP0 pid=198889) /home/FlagGems/src/flag_gems/config.py:154: UserWarning: resolve_user_setting: no exclude ops found; returning empty list
+(EngineCore_DP0 pid=198889)   warnings.warn(
+(EngineCore_DP0 pid=198889) /usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/library.py:365: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+(EngineCore_DP0 pid=198889)   Overriding a previously registered kernel for the same operator and the same dispatch key
+(EngineCore_DP0 pid=198889)   operator: aten::_assert_async(Tensor self) -> ()
+(EngineCore_DP0 pid=198889)     registered at /home/corex/sw_home/apps/pytorch/build/aten/src/ATen/RegisterSchema.cpp:6
+(EngineCore_DP0 pid=198889)   dispatch key: CUDA
+(EngineCore_DP0 pid=198889)   previous kernel: registered at /home/corex/sw_home/apps/pytorch/build/aten/src/ATen/RegisterCPU_2.cpp:1169
+(EngineCore_DP0 pid=198889)        new kernel: registered at /dev/null:241 (Triggered internally at /home/corex/sw_home/apps/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:154.)
+(EngineCore_DP0 pid=198889)   self.m.impl(
+(EngineCore_DP0 pid=198889) INFO 06-08 20:37:08 [parallel_state.py:1203] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.0.17:52815 backend=nccl
+(EngineCore_DP0 pid=198889) INFO 06-08 20:37:08 [parallel_state.py:1411] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] INFO model_runner.py:3592: Starting to load model /root/.cache/modelscope/hub/models/Qwen/Qwen3-4B...
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] [INFO] [vllm_fl.dispatch.manager] OpManager initialized: 4 ops with 24 implementations
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] INFO manager.py:158: OpManager initialized: 4 ops with 24 implementations
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] [INFO] [vllm_fl.dispatch.policy] Using custom config from '/home/vllm-plugin-FL/vllm_fl/dispatch/config/iluvatar.yaml'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] INFO policy.py:355: Using custom config from '/home/vllm-plugin-FL/vllm_fl/dispatch/config/iluvatar.yaml'
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] [INFO] [vllm_fl.dispatch.manager] Op 'attention_backend' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] INFO manager.py:473: Op 'attention_backend' using 'default.flagos' (kind=flagos, vendor=None)
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:10] INFO platform.py:176: Using attention backend via dispatch (use_mla=False): vllm.v1.attention.backends.triton_attn.TritonAttentionBackend
+Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  33% Completed | 1/3 [00:01<00:03,  1.61s/it]
+Loading safetensors checkpoint shards:  67% Completed | 2/3 [00:03<00:01,  1.64s/it]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.05it/s]
+Loading safetensors checkpoint shards: 100% Completed | 3/3 [00:03<00:00,  1.14s/it]
+(EngineCore_DP0 pid=198889)
+(EngineCore_DP0 pid=198889) INFO 06-08 20:37:14 [default_loader.py:308] Loading weights took 3.41 seconds
+(EngineCore_DP0 pid=198889) [2026-06-08 20:37:14] INFO model_runner.py:3691: Model loading took 7.5552 GiB memory and 3.666542 seconds
+(EngineCore_DP0 pid=198889) /usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py:857: ResourceWarning: Unclosed context <zmq.Context() at 0x7dc6033a8bd0>
+(EngineCore_DP0 pid=198889)   engine_core = EngineCoreProc(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ResourceWarning: Enable tracemalloc to get the object allocation traceback
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866] EngineCore failed to start.
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866] Traceback (most recent call last):
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     engine_core = EngineCoreProc(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     super().__init__(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 240, in _initialize_kv_caches
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     available_gpu_memory = self.model_executor.determine_available_memory()
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/executor/abstract.py", line 126, in determine_available_memory
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return self.collective_rpc("determine_available_memory")
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/executor/uniproc_executor.py", line 75, in collective_rpc
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     result = run_method(self.driver_worker, method, args, kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/v1/serial_utils.py", line 461, in run_method
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/home/vllm-plugin-FL/vllm_fl/worker/worker.py", line 479, in determine_available_memory
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     self.model_runner.profile_run()
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/home/vllm-plugin-FL/vllm_fl/worker/model_runner.py", line 4508, in profile_run
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     hidden_states, last_hidden_states = self._dummy_run(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/home/vllm-plugin-FL/vllm_fl/worker/model_runner.py", line 4232, in _dummy_run
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     outputs = self.model(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/home/vllm-plugin-FL/vllm_fl/compilation/graph.py", line 115, in __call__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return self.runnable(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return self._call_impl(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return forward_call(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 314, in forward
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     hidden_states = self.model(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/decorators.py", line 526, in __call__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     output = TorchCompileWithNoGuardsWrapper.__call__(self, *args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/wrapper.py", line 218, in __call__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return self._call_with_optional_nvtx_range(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/wrapper.py", line 109, in _call_with_optional_nvtx_range
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return callable_fn(*args, **kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/_dynamo/eval_frame.py", line 659, in _fn
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     raise e.with_traceback(None) from None
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866] torch._dynamo.exc.Unsupported: non-function or method super: <built-in function _disabled_torch_function_impl>
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866] from user code:
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]    File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen2.py", line 442, in forward
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     hidden_states, residual = layer(positions, hidden_states, residual)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 220, in forward
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     hidden_states = self.self_attn(
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 142, in forward
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     qkv, _ = self.qkv_proj(hidden_states)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/linear.py", line 565, in forward
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     output_parallel = self.quant_method.apply(self, input_, bias)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/linear.py", line 240, in apply
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return dispatch_unquantized_gemm()(layer, x, layer.weight, bias)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/utils.py", line 105, in default_unquantized_gemm
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return torch.nn.functional.linear(x, weight, bias)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/parameter.py", line 126, in __torch_function__
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]     return super().__torch_function__(func, types, args, kwargs)
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866] Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+(EngineCore_DP0 pid=198889) ERROR 06-08 20:37:15 [core.py:866]
+(EngineCore_DP0 pid=198889) Process EngineCore_DP0:
+(EngineCore_DP0 pid=198889) Traceback (most recent call last):
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore_DP0 pid=198889)     self.run()
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/multiprocessing/process.py", line 108, in run
+(EngineCore_DP0 pid=198889)     self._target(*self._args, **self._kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 870, in run_engine_core
+(EngineCore_DP0 pid=198889)     raise e
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+(EngineCore_DP0 pid=198889)     engine_core = EngineCoreProc(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+(EngineCore_DP0 pid=198889)     super().__init__(
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 109, in __init__
+(EngineCore_DP0 pid=198889)     num_gpu_blocks, num_cpu_blocks, kv_cache_config = self._initialize_kv_caches(
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core.py", line 240, in _initialize_kv_caches
+(EngineCore_DP0 pid=198889)     available_gpu_memory = self.model_executor.determine_available_memory()
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/executor/abstract.py", line 126, in determine_available_memory
+(EngineCore_DP0 pid=198889)     return self.collective_rpc("determine_available_memory")
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/executor/uniproc_executor.py", line 75, in collective_rpc
+(EngineCore_DP0 pid=198889)     result = run_method(self.driver_worker, method, args, kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/serial_utils.py", line 461, in run_method
+(EngineCore_DP0 pid=198889)     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+(EngineCore_DP0 pid=198889)     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/home/vllm-plugin-FL/vllm_fl/worker/worker.py", line 479, in determine_available_memory
+(EngineCore_DP0 pid=198889)     self.model_runner.profile_run()
+(EngineCore_DP0 pid=198889)   File "/home/vllm-plugin-FL/vllm_fl/worker/model_runner.py", line 4508, in profile_run
+(EngineCore_DP0 pid=198889)     hidden_states, last_hidden_states = self._dummy_run(
+(EngineCore_DP0 pid=198889)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+(EngineCore_DP0 pid=198889)     return func(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/home/vllm-plugin-FL/vllm_fl/worker/model_runner.py", line 4232, in _dummy_run
+(EngineCore_DP0 pid=198889)     outputs = self.model(
+(EngineCore_DP0 pid=198889)   File "/home/vllm-plugin-FL/vllm_fl/compilation/graph.py", line 115, in __call__
+(EngineCore_DP0 pid=198889)     return self.runnable(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+(EngineCore_DP0 pid=198889)     return self._call_impl(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+(EngineCore_DP0 pid=198889)     return forward_call(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 314, in forward
+(EngineCore_DP0 pid=198889)     hidden_states = self.model(
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/decorators.py", line 526, in __call__
+(EngineCore_DP0 pid=198889)     output = TorchCompileWithNoGuardsWrapper.__call__(self, *args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/wrapper.py", line 218, in __call__
+(EngineCore_DP0 pid=198889)     return self._call_with_optional_nvtx_range(
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/compilation/wrapper.py", line 109, in _call_with_optional_nvtx_range
+(EngineCore_DP0 pid=198889)     return callable_fn(*args, **kwargs)
+(EngineCore_DP0 pid=198889)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/torch/_dynamo/eval_frame.py", line 659, in _fn
+(EngineCore_DP0 pid=198889)     raise e.with_traceback(None) from None
+(EngineCore_DP0 pid=198889) torch._dynamo.exc.Unsupported: non-function or method super: <built-in function _disabled_torch_function_impl>
+(EngineCore_DP0 pid=198889)
+(EngineCore_DP0 pid=198889) from user code:
+(EngineCore_DP0 pid=198889)    File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen2.py", line 442, in forward
+(EngineCore_DP0 pid=198889)     hidden_states, residual = layer(positions, hidden_states, residual)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 220, in forward
+(EngineCore_DP0 pid=198889)     hidden_states = self.self_attn(
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/models/qwen3.py", line 142, in forward
+(EngineCore_DP0 pid=198889)     qkv, _ = self.qkv_proj(hidden_states)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/linear.py", line 565, in forward
+(EngineCore_DP0 pid=198889)     output_parallel = self.quant_method.apply(self, input_, bias)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/linear.py", line 240, in apply
+(EngineCore_DP0 pid=198889)     return dispatch_unquantized_gemm()(layer, x, layer.weight, bias)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/layers/utils.py", line 105, in default_unquantized_gemm
+(EngineCore_DP0 pid=198889)     return torch.nn.functional.linear(x, weight, bias)
+(EngineCore_DP0 pid=198889)   File "/usr/local/lib/python3.10/site-packages/vllm/model_executor/parameter.py", line 126, in __torch_function__
+(EngineCore_DP0 pid=198889)     return super().__torch_function__(func, types, args, kwargs)
+(EngineCore_DP0 pid=198889)
+(EngineCore_DP0 pid=198889) Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+(EngineCore_DP0 pid=198889)
+(EngineCore_DP0 pid=198889) sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+[rank0]:[W608 20:37:15.591274998 ProcessGroupNCCL.cpp:1518] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=198655) Traceback (most recent call last):
+(APIServer pid=198655)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/bin/vllm", line 7, in <module>
+(APIServer pid=198655)     sys.exit(main())
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/cli/main.py", line 73, in main
+(APIServer pid=198655)     args.dispatch_function(args)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/cli/serve.py", line 60, in cmd
+(APIServer pid=198655)     uvloop.run(run_server(args))
+(APIServer pid=198655)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/uvloop/__init__.py", line 69, in run
+(APIServer pid=198655)     return loop.run_until_complete(wrapper())
+(APIServer pid=198655)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=198655)   File "/usr/local/corex-4.4.0/lib64/python3/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=198655)     return await main
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 1398, in run_server
+(APIServer pid=198655)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 1417, in run_server_worker
+(APIServer pid=198655)     async with build_async_engine_client(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/contextlib.py", line 199, in __aenter__
+(APIServer pid=198655)     return await anext(self.gen)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 172, in build_async_engine_client
+(APIServer pid=198655)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/contextlib.py", line 199, in __aenter__
+(APIServer pid=198655)     return await anext(self.gen)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/entrypoints/openai/api_server.py", line 213, in build_async_engine_client_from_engine_args
+(APIServer pid=198655)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/async_llm.py", line 215, in from_vllm_config
+(APIServer pid=198655)     return cls(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/async_llm.py", line 134, in __init__
+(APIServer pid=198655)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 121, in make_async_mp_client
+(APIServer pid=198655)     return AsyncMPClient(*client_args)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 820, in __init__
+(APIServer pid=198655)     super().__init__(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/core_client.py", line 477, in __init__
+(APIServer pid=198655)     with launch_core_engines(vllm_config, executor_class, log_stats) as (
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/contextlib.py", line 142, in __exit__
+(APIServer pid=198655)     next(self.gen)
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/utils.py", line 903, in launch_core_engines
+(APIServer pid=198655)     wait_for_engine_startup(
+(APIServer pid=198655)   File "/usr/local/lib/python3.10/site-packages/vllm/v1/engine/utils.py", line 960, in wait_for_engine_startup
+(APIServer pid=198655)     raise RuntimeError(
+(APIServer pid=198655) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+(APIServer pid=198655) sys:1: ResourceWarning: unclosed <socket.socket fd=13, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('0.0.0.0', 8000)>
+(APIServer pid=198655) ResourceWarning: Enable tracemalloc to get the object allocation traceback
+(APIServer pid=198655) sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+root@a34852d34e08:/home/lab5#
